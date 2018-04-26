@@ -8,6 +8,14 @@ This project depends on:
 - [numpy](pypi.org/project/numpy/)
 - [nuitka](nuitka.net) (for compiling the executable)
 
+## Make actions
+- `make run`: Executes the python script of the game.
+- `make build`: Builds the script into the game's executable.
+- `make full-build`: Builds the script with all the packages that is used in the project into the game's executable.
+- `make debug`: Builds a debug-ready game's executable.
+- `make mypy`: Runs the mypy static type checker into the codebase.
+- `make install`: Install the `fruits` packages. Normally not necessary.
+
 ## How-to run the game
 To run the game, simply use `make run` into the root of the repository, this will execute the
 `fruits-game.py` script. Although is already available to run, this should be used only for development purposes,
@@ -21,5 +29,4 @@ because python is too slow a great experience. For play the game, first, build t
 - Use `Q` to switch teams.
 - Use `TAB` to switch fruits.
 - Use `W` to go to the main menu.
-
 
