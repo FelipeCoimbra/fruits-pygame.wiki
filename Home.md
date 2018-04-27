@@ -13,14 +13,17 @@ This project depends on:
 - `make mypy`: Runs the mypy static type checker into the codebase.
 - `make install`: Install the `fruits` packages. Normally not necessary.
 
+Also are defined the `build`, `full-build` and `debug` tasks for compiling purposes, but the compiling process is still buggy.
+
 ## How-to run the game
 To run the game, simply use `make run` into the root of the repository, this will execute the
 `fruits-game.py` script with the appropriate flags configured.
 
 ## Commands
-- Use the arrow keys to move the selected fruit.
-- Use `X` to enter launching mode.
-- Use `ESC` to exit launching mode.
+- Use the arrow keys to move the selected fruit. A fruit may only be moved in a jumpy mood. Use 'SPACE' to jump.
+- Use `TAB` to switch between fruits of the same team.
+- Use `X` to equip bomb. Note that you can't move while the bomb is equipped.
+- Use `C` to exit launching mode.
+- Click with the mouse as to deploy the bomb in a given direction when in launching mode.
 - Use `Q` to switch teams.
-- Use `TAB` to switch fruits.
 - Use `W` to go to the main menu.
