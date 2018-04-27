@@ -27,3 +27,6 @@ To run the game, simply use `make run` into the root of the repository, this wil
 - Click with the mouse as to deploy the bomb in a given direction when in launching mode.
 - Use `Q` to switch teams.
 - Use `W` to go to the main menu.
+
+## Game Objects
+- Fruits, Terrain, Menu Buttons belong to Game Object class which have different components like meshs or colliders. To make a game object drawable, just instantiate this and register such Game Object on the World Object and it will be drawn and updated at each game frame.
